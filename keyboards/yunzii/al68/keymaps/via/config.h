@@ -1,0 +1,5 @@
+#pragma once
+#define RGB_MATRIX_EFFECT_VIALRGB_DIRECT
+
+#define TAPPING_TERM 150
+#define PERMISSIVE_HOLD
